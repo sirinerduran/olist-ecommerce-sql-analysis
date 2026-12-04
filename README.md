@@ -1,7 +1,5 @@
-<img width="1287" height="771" alt="Ekran görüntüsü 2026-12-04 230707" src="https://github.com/user-attachments/assets/7ca9347f-4df1-4eea-8ab7-91cf8758456b" />
-<img width="1292" height="776" alt="Ekran görüntüsü 2026-12-04 230718" src="https://github.com/user-attachments/assets/8c63a007-b442-4fc5-bef6-5629d9a74843" />
-<img width="1301" height="747" alt="Ekran görüntüsü 2026-12-04 230733" src="https://github.com/user-attachments/assets/170449cc-bdbf-47f6-9964-510e09c68886" />
-# Olist E-Commerce Sales & Operations SQL Analysis
+
+Olist E-Commerce Sales & Operations SQL Analysis
 
 In this project, real order, product, customer, and payment data from the Brazilian e-commerce platform Olist were analyzed in MySQL to extract actionable insights into sales and operational performance. The analysis addresses key business questions including top-revenue products and categories, month-over-month revenue growth rates, state-level seller rankings, customer retention segments, and delivery lead times. Multi-table `JOIN`s, Common Table Expressions (`CTE`), and window functions (`ROW_NUMBER`, `LAG`) were utilized to build a scalable and structured SQL analysis pipeline.
 
@@ -12,3 +10,7 @@ In this project, real order, product, customer, and payment data from the Brazil
 
 ## Repository Structure
 - `olist_sales_analysis.sql`: Commented SQL queries answering 12 distinct business and operational questions.
+
+<img width="1288" height="747" alt="Ekran görüntüsü 2026-12-04 232149" src="https://github.com/user-attachments/assets/9f5e87a7-6c51-4ec6-84a3-7bee23d75888" />
+<img width="1287" height="746" alt="Ekran görüntüsü 2026-12-04 232211" src="https://github.com/user-attachments/assets/f70c1ae3-6f4a-479f-8874-70bb8974f63f" />
+<img width="1285" height="716" alt="Ekran görüntüsü 2026-12-04 232224" src="https://github.com/user-attachments/assets/611a77bc-d57c-4610-8970-038254006722" />
